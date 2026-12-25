@@ -1,8 +1,8 @@
 {
   "version": "1.0.3",
-  "url": "downloads/Pineapple-1.0.3-fac3a54.zip",
-  "sha256": "213346a2242751f835bf41677cbe07c26ff9b92d039c75b1c84fd1b4bfb4b5d3",
-  "signature": "zH/C2v+HSDrNrEHq2NmgUUC5N2yCjBD12zMCWThiorSyJn5/qc3VGOiywGGz0ORT0Y0+94wfWyP1HS7C/cJV5g==",
+  "url": "downloads/Pineapple-1.0.3-2533184.zip",
+  "sha256": "1203ab00e119de0fd8a81dda47e209d942753b3285a65bd608282d2682c0d82e",
+  "signature": "ggv058TPT+4FdIiAnT50M+8PQXVVzhqyK+M86/7rcDYc912Q5MRs5QUzf08llTEVKc4XxLPfE+RJLOiBOQqorw==",
   "changelog": [
     "1.0.3",
     "•  The panel says Off, Awake, Active or Away",
