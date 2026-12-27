@@ -1,14 +1,14 @@
 {
   "version": "1.0.3",
-  "url": "downloads/Pineapple-1.0.3-dd67d61.zip",
-  "sha256": "88711d1c5e9a5207ca4d7e7c90bda959ae2941b6585cc765d3ea29b4bd5a3059",
-  "signature": "bZdcG8ocRxr+kKXdK4Ee94KJuCwIuAM4r8RdYxvLaBB7fOf5f0a6TWoIBld/Ra760xGGMKzTrliew1Znpbi0bg==",
+  "url": "downloads/Pineapple-1.0.3-c446953.zip",
+  "sha256": "60a2644d9d265bc079a3e3f3e38d7de603b08801ab272e95410a2bcfa258a184",
+  "signature": "Rh+u7ZVKSmOYkQyi8t+MCbcOny2fKwANkk45FxoUsjdi8uRpeIm+dj3iRfF46OG14GMDDAz+kXt/+pTLKUqh4g==",
   "changelog": [
     "1.0.3",
     "•  The panel says Off, Awake, Active or Away",
     "•  Preview versions for those who want them first",
     "•  Power Mode can be taken out of the tray menu",
-    "•  Plain green dot instead of the green and red one",
+    "•  Green and yellow dot instead of the green and red one",
     "",
     "1.0.2",
     "•  Pin a window on top: Win+Shift+E",
