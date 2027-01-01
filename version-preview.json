@@ -1,10 +1,11 @@
 {
   "version": "1.0.3",
-  "url": "downloads/Pineapple-1.0.3-c446953.zip",
-  "sha256": "60a2644d9d265bc079a3e3f3e38d7de603b08801ab272e95410a2bcfa258a184",
-  "signature": "Rh+u7ZVKSmOYkQyi8t+MCbcOny2fKwANkk45FxoUsjdi8uRpeIm+dj3iRfF46OG14GMDDAz+kXt/+pTLKUqh4g==",
+  "url": "downloads/Pineapple-1.0.3-9677615.zip",
+  "sha256": "a51235c125113efbbdb19ae2e013694ed9fb81e67ae74a432f9152ed7b95c9d0",
+  "signature": "1CRAYeLexfbfe2y5TUpNlSPZ4TLJbnoV/NKvh21/Drt0X3XLHpZbLRKabE3epagLuY5V7n5fXI0gtG+M5MV8dw==",
   "changelog": [
     "1.0.3",
+    "•  Stash a window: Win+Shift+D",
     "•  The panel says Off, Awake, Active or Away",
     "•  Preview versions for those who want them first",
     "•  Power Mode can be taken out of the tray menu",
